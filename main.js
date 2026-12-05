@@ -9,3 +9,13 @@ catch{status.textContent='No fue posible copiar automáticamente. Selecciona los
 
 document.querySelectorAll('[data-highlight-until]').forEach(el=>{if(Date.now()>=Date.parse(el.dataset.highlightUntil))el.hidden=true;});
 const upcoming=document.querySelector('.upcoming-home');if(upcoming&&[...upcoming.querySelectorAll('[data-highlight-until]')].every(el=>el.hidden))upcoming.hidden=true;
+
+// Vigencia de anuncios según la fecha de Chile.
+function actualizarAnunciosJTL(){
+ try {const hoy=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Santiago',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ document.querySelectorAll('[data-visible-until]').forEach(el=>{el.hidden=hoy>=el.dataset.visibleUntil;});
+ const proximas=document.getElementById('agenda-proximas'); const categoria=document.getElementById('proximas-actividades');
+ if(proximas&&categoria) categoria.hidden=[...proximas.children].every(el=>el.hidden);
+ }catch(e){}
+}
+actualizarAnunciosJTL();setInterval(actualizarAnunciosJTL,60000);

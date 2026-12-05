@@ -287,3 +287,57 @@ img{max-width:100%}
 /* Afiches y contacto: ajustes exclusivos de Agenda. */
 .agenda-page #agenda-proximas>.section>img{display:block;width:100%;max-width:800px;height:auto;max-height:none;object-fit:contain;margin-inline:auto}
 .agenda-page .agenda-footer-group .jtl-wa-launch{position:static;width:100%;max-width:280px;min-height:46px;margin:12px 0 0;padding:11px 14px;white-space:normal;overflow-wrap:anywhere;text-align:center}
+/* Actualización diciembre 2026: mantiene la identidad visual existente. */
+.home-schedule{line-height:1.6;margin:1rem 0;color:inherit}.jtl-local-video{display:block;width:100%;max-width:850px;max-height:480px;background:#142536;border-radius:12px;margin-top:1rem}.jtl-embed{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:10px;background:#142536;margin-bottom:1rem}.jtl-video-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.december-event{padding-top:3rem;padding-bottom:3rem}[hidden]{display:none!important}
+
+.preview-banner{background:#20304d;color:#fff;text-align:center;font-size:12px;padding:8px 12px;letter-spacing:.04em}.preview-pending{aspect-ratio:16/9;background:#e9eff0;color:#36525c;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;font-weight:700;letter-spacing:.06em;padding:12px;border-radius:8px}.preview-note{font-size:.9rem;color:#53636c}
+
+/* JTL · navegación fluida y movimiento discreto (vista previa diciembre 2026). */
+body.jtl-motion-ready > header{position:sticky;top:0;z-index:100;box-shadow:0 1px 0 #25326012;transition:box-shadow .22s ease;background:#fff}
+body.jtl-motion-ready > header.jtl-header-scrolled{box-shadow:0 7px 25px #152b4518}
+.jtl-scroll-progress{position:absolute;left:0;right:0;bottom:0;height:3px;pointer-events:none;background:#e5edf1;overflow:hidden}
+.jtl-scroll-progress>span{display:block;width:100%;height:100%;background:linear-gradient(90deg,#253260,#159bbf);transform:scaleX(0);transform-origin:left center}
+.jtl-back-top{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:20px;z-index:1000;width:46px;height:46px;display:grid;place-items:center;border:1px solid #d2e0e7;background:#fff;color:#253260;border-radius:50%;box-shadow:0 4px 16px #25326022;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.jtl-back-top:focus-visible{outline:3px solid #159bbf;outline-offset:3px}
+.jtl-back-top[hidden]{display:none!important}
+.jtl-enter{animation:jtl-reveal .58s cubic-bezier(.22,.72,.25,1) both;animation-delay:var(--jtl-delay,0ms)}
+@keyframes jtl-reveal{from{opacity:.20;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.jtl-enter:focus-within{animation:none}
+@media(hover:hover) and (pointer:fine){
+ .jtl-motion-ready main .group-card{transition:box-shadow .24s ease,border-color .24s ease,translate .24s ease}
+ .jtl-motion-ready main .group-card:hover{translate:0 -4px;box-shadow:0 12px 28px #25326015;border-color:#b4cbd8}
+ .jtl-motion-ready header nav a:not(.nav-cta){transition:color .2s ease;text-underline-offset:6px}
+ .jtl-motion-ready header nav a:not(.nav-cta):hover{color:#126383;text-decoration:underline}
+ .jtl-back-top:hover{background:#253260;color:#fff;transform:translateY(-2px)}
+}
+@media(max-width:720px){
+ body.jtl-motion-ready:has(.home-cover){scroll-behavior:smooth;scroll-padding-top:100px}
+ .jtl-back-top{left:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:44px;height:44px}
+ .jtl-enter{animation-duration:.42s;animation-delay:0ms}
+}
+@media(prefers-reduced-motion:reduce){
+ body.jtl-motion-ready:has(.home-cover){scroll-behavior:auto}
+ .jtl-motion-ready *, .jtl-motion-ready *::before,.jtl-motion-ready *::after{animation-duration:.001ms!important;animation-delay:0ms!important;transition-duration:.001ms!important}
+ .jtl-enter{animation:none!important;opacity:1;transform:none}
+ .jtl-motion-ready main .group-card:hover{translate:none}
+}
+
+/* Catálogo audiovisual JTL */
+.media-collection{margin-top:1.5rem}.jtl-media-card{min-width:0}.jtl-media-screen{position:relative;display:grid;place-items:center;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:linear-gradient(140deg,#253260,#176c79);margin-bottom:1rem}.jtl-media-screen img,.jtl-media-screen iframe,.jtl-media-screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border:0}.jtl-media-screen img{object-fit:cover}.jtl-media-play{z-index:1;border:1px solid #fff9;border-radius:8px;padding:12px 20px;background:#162b3deb;color:white;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}.jtl-media-play:focus-visible{outline:3px solid white;outline-offset:4px}.jtl-media-fallback{font-size:.9rem;display:inline-block;margin-top:.5rem}
+
+/* Campaña de Navidad 2026: gráfica aprobada, sin recortes. */
+.jtl-christmas-feature{max-width:1060px;margin:24px 0 28px;overflow:hidden;border:1px solid #d4e0e5;border-radius:14px;background:#fff;box-shadow:0 8px 30px #152b4510;min-width:0}
+.jtl-christmas-feature .jtl-christmas-art{display:block;width:100%;height:auto;max-width:none;max-height:none;aspect-ratio:16/9;object-fit:contain;margin:0;background:#071b2d;border-radius:0}
+.jtl-christmas-copy{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(16px,3vw,32px);flex-wrap:wrap}
+.jtl-christmas-copy>div:first-child{flex:1 1 300px;min-width:0}
+.jtl-christmas-copy h3{font-size:clamp(22px,3vw,31px);line-height:1.2;color:#253260;margin:8px 0 12px}
+.jtl-christmas-copy p{margin:0 0 6px;line-height:1.6}
+.jtl-christmas-copy .actions{margin:0!important;flex-wrap:wrap}
+@media(max-width:720px){.jtl-christmas-feature{margin:16px 0 22px;border-radius:10px}.jtl-christmas-copy{gap:14px}.jtl-christmas-copy .actions{width:100%}.jtl-christmas-copy .actions .button{max-width:100%;white-space:normal}}
+
+/* Acceso visible a la invitación de Navidad, sin modificar la portada aprobada. */
+.jtl-christmas-notice{background:#142b40;color:#fff;padding:12px clamp(16px,5vw,80px);font-size:15px;line-height:1.45}
+.jtl-christmas-notice a{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px;color:#fff;text-decoration:none}
+.jtl-christmas-notice a:hover .jtl-notice-link{text-decoration:underline}.jtl-christmas-notice a:focus-visible{outline:2px solid #efcb83;outline-offset:5px}
+.jtl-notice-link{color:#efcb83;font-weight:700;white-space:nowrap}#navidad-2026{scroll-margin-top:120px}
+@media(max-width:720px){.jtl-christmas-notice{font-size:13px;padding:10px 16px}#navidad-2026{scroll-margin-top:90px}}
